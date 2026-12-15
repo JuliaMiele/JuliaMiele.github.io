@@ -418,3 +418,50 @@ h2 {
         padding: 32px;
     }
 }
+
+.certificate-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.certificate-card {
+    padding: 28px;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    background: var(--surface);
+}
+
+.certificate-card h3 {
+    margin-bottom: 14px;
+    font-size: 1.5rem;
+}
+
+.certificate-card p,
+.certificate-card ul {
+    color: var(--text-muted);
+}
+
+.certificate-card ul {
+    padding-left: 20px;
+}
+
+.certificate-date {
+    margin: 0 0 10px;
+    color: var(--accent) !important;
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.certificate-note {
+    margin-top: 24px;
+    color: var(--text-muted);
+}
+
+@media (max-width: 700px) {
+    .certificate-grid {
+        grid-template-columns: 1fr;
+    }
+}
